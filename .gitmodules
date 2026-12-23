@@ -1,0 +1,3 @@
+[submodule "lib/nn"]
+	path = lib/nn
+	url = git@github.com:oxxide216/nn
